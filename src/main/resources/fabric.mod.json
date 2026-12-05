@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "lifesteal_simple",
+	"version": "${version}",
+	"name": "Lifesteal Simple",
+	"description": "A server side lifesteal mod: dying costs a permanent heart, killers gain one, and running out of hearts gets you banned.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/lifesteal_simple/icon.png",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"dev.mesa.lssimple.LifestealSimple"
+		]
+	},
+	"mixins": [
+		"lifesteal_simple.mixins.json",
+		{
+			"config": "lifesteal_simple.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
