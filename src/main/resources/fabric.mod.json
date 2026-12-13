@@ -5,7 +5,7 @@
 	"name": "Lifesteal Simple",
 	"description": "A server side lifesteal mod: dying costs a permanent heart, killers gain one, and running out of hearts gets you banned.",
 	"authors": [
-		"Me!"
+		"mesadev"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",

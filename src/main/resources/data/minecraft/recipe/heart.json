@@ -1,0 +1,28 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"D": "minecraft:diamond",
+		"G": "minecraft:gold_block",
+		"B": "minecraft:diamond_block"
+	},
+	"pattern": [
+		"DGD",
+		"GBG",
+		"DGD"
+	],
+	"result": {
+		"count": 1,
+		"id": "minecraft:nether_star",
+		"components": {
+			"minecraft:custom_name": {
+				"text": "Heart",
+				"color": "red",
+				"italic": false
+			},
+			"minecraft:custom_data": {
+				"lifesteal_heart": true
+			}
+		}
+	}
+}

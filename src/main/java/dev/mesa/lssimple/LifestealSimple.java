@@ -16,6 +16,8 @@ public class LifestealSimple implements ModInitializer {
 		HeartEvents.register();
 		HeartUseHandler.register();
 		WithdrawHeartsCommand.register();
+		SetHeartsCommand.register();
+		GiveBeaconCommand.register();
 
 		LOGGER.info("Lifesteal Simple initialized");
 	}

@@ -31,6 +31,7 @@ import net.minecraft.world.level.storage.LevelResource;
 public final class PermanentHearts {
 	public static final int DEFAULT_HEARTS = 10;
 	public static final int MIN_HEARTS = 1;
+	public static final int REVIVED_HEARTS = 5;
 
 	private static final double HEALTH_PER_HEART = 2.0D;
 	private static final String FILE_NAME = "lifesteal_hearts.json";
